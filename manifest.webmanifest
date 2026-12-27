@@ -1,7 +1,7 @@
 {
-  "name": "Männer 3 – Bierkasse",
-  "short_name": "Bierkasse",
-  "description": "Bierkasse der Männer 3 – HSG Bargau-Bettringen",
+  "name": "Löwenhölle – Männer 3",
+  "short_name": "Löwenhölle",
+  "description": "Team-App der Männer 3 – HSG Bargau-Bettringen",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
